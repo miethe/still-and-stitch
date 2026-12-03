@@ -10,7 +10,6 @@
       --page: #F7F0E5;
       --card: #FFFAF2;
       --text: #3A2A38;
-      --secondary: #5C4958;
       --accent: #66475F;
       --hairline: #D6C6CE;
       --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -21,7 +20,6 @@
         --page: #1B1619;
         --card: #241D22;
         --text: #F7EAF0;
-        --secondary: #D7C2CE;
         --accent: #E8BACF;
         --hairline: #68545F;
       }
@@ -42,8 +40,6 @@
       padding: clamp(24px, 6vw, 56px) 20px 36px;
     }
 
-    .masthead { margin-bottom: 18px; }
-
     main {
       padding: clamp(20px, 5vw, 40px);
       border: 1px solid var(--hairline);
@@ -52,14 +48,13 @@
       overflow-wrap: anywhere;
     }
 
-    h1, h2, .wordmark {
+    h1, .wordmark {
       font-family: var(--serif);
       font-weight: 600;
       line-height: 1.12;
     }
 
     h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
-    h2 { margin: 1.25em 0 0.3em; font-size: 1.5rem; }
     p { margin: 0.65em 0 0; }
 
     a {
@@ -75,12 +70,6 @@
     }
 
     .wordmark { font-size: 1.25rem; }
-    h1 .wordmark { font-size: inherit; }
-
-    .last-updated {
-      margin-top: 1.5em;
-      color: var(--secondary);
-    }
 
     footer { margin-top: 18px; }
     footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
