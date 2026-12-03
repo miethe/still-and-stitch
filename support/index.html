@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Still &amp; Stitch support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #F7F0E5;
+      --card: #FFFAF2;
+      --text: #3A2A38;
+      --secondary: #5C4958;
+      --accent: #66475F;
+      --hairline: #D6C6CE;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #1B1619;
+        --card: #241D22;
+        --text: #F7EAF0;
+        --secondary: #D7C2CE;
+        --accent: #E8BACF;
+        --hairline: #68545F;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 1.0625rem/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .page {
+      max-width: 40rem;
+      margin-inline: auto;
+      padding: clamp(24px, 6vw, 56px) 20px 36px;
+    }
+
+    .masthead { margin-bottom: 18px; }
+
+    main {
+      padding: clamp(20px, 5vw, 40px);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      background: var(--card);
+      overflow-wrap: anywhere;
+    }
+
+    h1, h2, .wordmark {
+      font-family: var(--serif);
+      font-weight: 600;
+      line-height: 1.12;
+    }
+
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin: 1.25em 0 0.3em; font-size: 1.5rem; }
+    p { margin: 0.65em 0 0; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .wordmark { font-size: 1.25rem; }
+    h1 .wordmark { font-size: inherit; }
+
+    .last-updated {
+      margin-top: 1.5em;
+      color: var(--secondary);
+    }
+
+    footer { margin-top: 18px; }
+    footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+    footer a { display: inline-block; padding-block: 8px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="wordmark" href="../index.html">Still &amp; Stitch</a>
+    </header>
+    <main>
+      <h1>Still &amp; Stitch support</h1>
+      <h2>Get started</h2>
+      <p>On the welcome screen, tap <strong>Continue</strong>, then <strong>Try a guided starter</strong> to open Practice Ball. You can also open <strong>Library</strong> for the included crochet patterns. On an active project, mark a row or round finished to save your place. Open <strong>Home</strong> and choose your project to continue.</p>
+      <h2>Bring a pattern</h2>
+      <p>Use <strong>Create</strong> to add a PDF, paste instructions, or import from a supported pattern page. Check the result against your source before starting. If a page cannot be imported, try a PDF or text you have permission to use. Bring in only patterns, text and images you have the right to use.</p>
+      <h2>Get help</h2>
+      <p>Contact <a class="contact" href="mailto:stillandstitch@miethe.dev">stillandstitch@miethe.dev</a>. Include the app version, your device model and OS version, what you tried, and what appeared on screen. Describe the issue without sending purchased patterns, private photos, or personal information unless needed and agreed first.</p>
+      <p><a href="../privacy/">Read our privacy policy</a>.</p>
+      <p class="last-updated">Last updated 3 December 2026</p>
+    </main>
+    <footer>
+      <nav aria-label="Site">
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
